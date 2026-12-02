@@ -10,8 +10,8 @@ Agent Skills for authoring guidelines and reviewing work against them. Chinese i
 
 | 技能 | 用途 | 状态 |
 | --- | --- | --- |
-| [spec-authoring · 规范构建](spec-authoring/SKILL.md) | 构建或修订规范，将背景与要求形成共同原则、约定和边界，保留具体做法的选择空间 | 已发布 `v0.2.3` |
-| [spec-review · 审阅](spec-review/SKILL.md) | 依据适用规范审阅已有内容，核对全部适用要求和位置，在聊天中给出问题与判断；对象也可以是规范本身 | 已发布 `v0.2.3` |
+| [spec-authoring · 规范构建](spec-authoring/SKILL.md) | 构建或修订规范，将背景与要求形成共同原则、约定和边界，保留具体做法的选择空间 | 已发布 `v0.2.4` |
+| [spec-review · 审阅](spec-review/SKILL.md) | 依据适用规范审阅已有内容，核对全部适用要求和位置，在聊天中给出问题与判断；对象也可以是规范本身 | 已发布 `v0.2.4` |
 
 规范构建不以领域清单限定用途，也不要求固定栏目、执行步骤或输出模板。审阅以全部适用要求得到核对为完成标准，核对方式和结果组织按任务选择，默认在聊天中交付。
 
@@ -30,16 +30,16 @@ Agent Skills for authoring guidelines and reviewing work against them. Chinese i
 安装规范构建技能，向 Codex 发送：
 
 ```text
-$skill-installer 安装 https://github.com/Ethan-decoy/spec-skills/tree/v0.2.3/spec-authoring
+$skill-installer 安装 https://github.com/Ethan-decoy/spec-skills/tree/v0.2.4/spec-authoring
 ```
 
 安装审阅技能：
 
 ```text
-$skill-installer 安装 https://github.com/Ethan-decoy/spec-skills/tree/v0.2.3/spec-review
+$skill-installer 安装 https://github.com/Ethan-decoy/spec-skills/tree/v0.2.4/spec-review
 ```
 
-这些入口固定到 `v0.2.3`。需要跟随最新源码时，将链接中的 `v0.2.3` 换成 `main`。更新已有安装时，请明确要求替换同名技能。
+这些入口固定到 `v0.2.4`。需要跟随最新源码时，将链接中的 `v0.2.4` 换成 `main`。更新已有安装时，请明确要求替换同名技能。
 
 ### 手动安装
 
@@ -97,6 +97,8 @@ spec-review/
 技能不包含可执行脚本或外部服务依赖。
 
 ## 验证与反馈
+
+`v0.2.4` 补充 `spec-authoring` 的中英文触发描述，明确把讨论中的做法写成今后共同沿用的约定，以及把新约定补进已有规范的用法。
 
 `v0.2.3` 补充共同适用约定的取舍指导，以及审阅时证据应回答条款实际要求的指导，同步英文译文。实验分支安装到本机后，用户实际使用反馈良好，现纳入主线；格式、中英文对应及安装包完整性检查通过。
 

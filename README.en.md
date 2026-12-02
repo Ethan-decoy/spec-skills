@@ -8,8 +8,8 @@ Agent Skills for building guidelines and reviewing existing material against app
 
 | Skill | Purpose | Status |
 | --- | --- | --- |
-| [spec-authoring · Guideline Authoring](spec-authoring/SKILL.en.md) | Build or revise guidelines, forming shared principles, conventions, and boundaries from context and requirements while preserving choice of methods | Released `v0.2.3` |
-| [spec-review · Review](spec-review/SKILL.en.md) | Review existing material against applicable guidelines, checking every applicable requirement and location and reporting findings in chat; the material may itself be a guideline document | Released `v0.2.3` |
+| [spec-authoring · Guideline Authoring](spec-authoring/SKILL.en.md) | Build or revise guidelines, forming shared principles, conventions, and boundaries from context and requirements while preserving choice of methods | Released `v0.2.4` |
+| [spec-review · Review](spec-review/SKILL.en.md) | Review existing material against applicable guidelines, checking every applicable requirement and location and reporting findings in chat; the material may itself be a guideline document | Released `v0.2.4` |
 
 Guideline Authoring applies wherever shared conventions are needed and does not prescribe fixed sections, steps, or output templates. Review is complete when all applicable requirements have been checked; methods and the organization of results suit the task, with delivery in chat by default.
 
@@ -28,16 +28,16 @@ The two skills can be installed independently as needed.
 To install Guideline Authoring, send this to Codex:
 
 ```text
-$skill-installer install https://github.com/Ethan-decoy/spec-skills/tree/v0.2.3/spec-authoring
+$skill-installer install https://github.com/Ethan-decoy/spec-skills/tree/v0.2.4/spec-authoring
 ```
 
 To install Review:
 
 ```text
-$skill-installer install https://github.com/Ethan-decoy/spec-skills/tree/v0.2.3/spec-review
+$skill-installer install https://github.com/Ethan-decoy/spec-skills/tree/v0.2.4/spec-review
 ```
 
-These URLs are pinned to `v0.2.3`. To follow the latest source, replace `v0.2.3` with `main`. When updating an existing installation, explicitly request replacement of the skills with the same names.
+These URLs are pinned to `v0.2.4`. To follow the latest source, replace `v0.2.4` with `main`. When updating an existing installation, explicitly request replacement of the skills with the same names.
 
 ### Manual installation
 
@@ -95,6 +95,8 @@ spec-review/
 The skill contains no executable scripts or external service dependencies.
 
 ## Validation and feedback
+
+`v0.2.4` updates the Chinese and English `spec-authoring` descriptions to cover turning a discussed practice into a shared convention for future work and adding a convention to existing guidelines.
 
 `v0.2.3` adds guidance on tradeoffs among jointly applicable conventions and on evidence that answers the actual review requirement, with corresponding English translations. After installing the experimental branch locally, the user reported good results in actual use, and these changes are now included in the main branch. Format, Chinese/English alignment, and archive integrity checks passed.
 
